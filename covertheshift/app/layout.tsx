@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Familjen_Grotesk, Spline_Sans_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { MetaPixel } from "@/components/meta-pixel";
 import { Shell } from "@/components/shell";
 import "./globals.css";
@@ -38,6 +39,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <Shell>{children}</Shell>
         <MetaPixel />
+        <Analytics />
       </body>
     </html>
   );

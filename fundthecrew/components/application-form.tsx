@@ -20,12 +20,12 @@ const creditOptions = [
 ] as const;
 
 const revenueOptions = [
-  "Under $100,000",
-  "$100,000 to $250,000",
-  "$250,000 to $500,000",
-  "$500,000 to $1,000,000",
-  "$1,000,000 to $2,000,000",
-  "Over $2,000,000",
+  "Under $250,000",
+  "$250-500k",
+  "$500k-$1m",
+  "$1-2.5m",
+  "$2.5-$5m",
+  "$5m +",
 ] as const;
 
 type Draft = {
